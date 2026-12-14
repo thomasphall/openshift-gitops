@@ -1,0 +1,23 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources: [fixtures.yaml]
+# kustomization.yaml excerpt
+patches:
+  - target:
+      group: cluster.open-cluster-management.io
+      version: v1
+      kind: ManagedCluster
+      name: virt-east
+    patch: |-
+      - op: add
+        path: /metadata/labels/acm~1cnv-operator-install
+        value: "true"
+  - target:
+      group: cluster.open-cluster-management.io
+      version: v1
+      kind: ManagedCluster
+      name: virt-west
+    patch: |-
+      - op: add
+        path: /metadata/labels/acm~1cnv-operator-install
+        value: "true"
