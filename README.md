@@ -18,6 +18,6 @@ kustomize build . | python3 verify.py
 
 ![Example run](example.png)
 
-[Field guide](https://blog.thall.site/posts/acm-217-cross-cluster-vm-live-migration/) · [Thomas Hall](https://github.com/thomasphall)
+[Field guide](https://thomasphall.github.io/posts/acm-217-cross-cluster-vm-live-migration/) · [Thomas Hall](https://github.com/thomasphall)
 
 Personal project. Linked articles and excerpts by Thomas Hall are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
